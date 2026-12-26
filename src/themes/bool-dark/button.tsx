@@ -25,7 +25,8 @@ const kindClasses = Object.freeze({
         "border-undenary",
         "bg-octonary",
         "text-white",
-        "enabled:hover:border-temporary"
+        "enabled:hover:border-temporary",
+        "enabled:hover:bg-undenary"
     ],
     primary: [
         "border-quinary",
@@ -71,16 +72,18 @@ export const Button = ({
             ],
             macroJoin([
                 "enabled:cursor-pointer",
+                "enabled:active:scale-[0.97]",
                 "border",
                 "rounded-xl",
                 "font-semibold",
-                "transition-colors",
-                "ease-linear",
+                "transition",
+                "ease-out",
                 "duration-200",
                 "w-fit",
-                "focus-visible:outline-2",
-                "focus-visible:outline-offset-2",
-                "focus-visible:outline-secondary",
+                "outline-hidden",
+                "focus-visible:shadow-[0_0_0_3px]",
+                "focus-visible:shadow-secondary/50",
+                "focus-visible:border-secondary",
                 "opacity-100",
                 "disabled:opacity-60"
             ])

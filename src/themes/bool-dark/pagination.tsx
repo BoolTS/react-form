@@ -32,12 +32,15 @@ const pageButtonClasses = macroJoin([
     "font-medium",
     "tabular-nums",
     "transition",
+    "duration-200",
+    "ease-out",
     "enabled:cursor-pointer",
+    "enabled:active:scale-[0.97]",
     "disabled:cursor-not-allowed",
     "disabled:opacity-40",
-    "focus-visible:outline-2",
-    "focus-visible:outline-offset-2",
-    "focus-visible:outline-secondary"
+    "outline-hidden",
+    "focus-visible:shadow-[0_0_0_3px]",
+    "focus-visible:shadow-secondary/50"
 ]);
 
 const arrowClasses = macroJoin([

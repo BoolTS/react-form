@@ -319,6 +319,8 @@ export const Table = <T extends string = string>({
                                         "[&_td]:border-undenary",
                                         "group",
                                         "transition-all",
+                                        "duration-200",
+                                        "ease-out",
                                         "cursor-pointer",
                                         "[&_td]:transition-all",
 

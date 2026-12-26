@@ -194,7 +194,13 @@ export const CheckList = ({
                                                     ? [
                                                           isValid
                                                               ? "border-undenary"
-                                                              : "border-error"
+                                                              : "border-error",
+                                                          ...(disabled ||
+                                                          !isValid
+                                                              ? []
+                                                              : [
+                                                                    "hover:not-focus-visible:border-temporary"
+                                                                ])
                                                       ]
                                                     : [
                                                           isValid
@@ -207,15 +213,19 @@ export const CheckList = ({
                                                 "flex-nowrap",
                                                 "items-center",
                                                 "gap-x-2",
-                                                "transition-all",
+                                                "transition",
+                                                "duration-200",
+                                                "ease-out",
                                                 "border",
                                                 "rounded-xl",
                                                 "cursor-pointer",
                                                 "bg-nonary",
+                                                "not-aria-disabled:hover:bg-octonary",
                                                 "text-septenary",
-                                                "focus-visible:outline-2",
-                                                "focus-visible:outline-offset-2",
-                                                "focus-visible:outline-secondary",
+                                                "outline-hidden",
+                                                "focus-visible:shadow-[0_0_0_3px]",
+                                                "focus-visible:shadow-secondary/50",
+                                                "focus-visible:border-secondary",
                                                 "aria-disabled:cursor-not-allowed",
                                                 "aria-disabled:opacity-60"
                                             ])
@@ -253,7 +263,10 @@ export const CheckList = ({
                                                         "justify-center",
                                                         "items-center",
                                                         "rounded-full",
-                                                        "border"
+                                                        "border",
+                                                        "transition",
+                                                        "duration-200",
+                                                        "ease-out"
                                                     ])
                                                 )}>
                                                 <Check
@@ -263,13 +276,19 @@ export const CheckList = ({
                                                                 controlSize
                                                             ],
                                                             ...(!isChecked
-                                                                ? ["opacity-0"]
+                                                                ? [
+                                                                      "opacity-0",
+                                                                      "scale-50"
+                                                                  ]
                                                                 : [
-                                                                      "opacity-100"
+                                                                      "opacity-100",
+                                                                      "scale-100"
                                                                   ])
                                                         ],
                                                         macroJoin([
-                                                            "transition-all",
+                                                            "transition",
+                                                            "duration-200",
+                                                            "ease-out",
                                                             "text-white"
                                                         ])
                                                     )}
@@ -297,6 +316,7 @@ export const CheckList = ({
                         title={invalidMessage}>
                         <p
                             className={classJoiner([
+                                "animate-fade-in",
                                 "text-error",
                                 "text-nowrap",
                                 "truncate",

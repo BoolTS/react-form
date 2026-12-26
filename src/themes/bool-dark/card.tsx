@@ -39,7 +39,10 @@ export const Card = ({
                         "flex",
                         "flex-col",
                         "rounded-xl",
-                        "border"
+                        "border",
+                        "transition-colors",
+                        "duration-200",
+                        "ease-out"
                     ])
                 )}
                 {...props}

@@ -100,7 +100,13 @@ export const Input = ({
                               "inline-block",
                               "bg-transparent",
                               "cursor-pointer",
-                              ...(!isValid ? ["ring-2", "ring-error"] : [])
+                              ...(!isValid
+                                  ? [
+                                        "ring-2",
+                                        "ring-error",
+                                        "focus-within:ring-4"
+                                    ]
+                                  : [])
                           ]),
                     ...(!isValid
                         ? ["border-error", "focus-within:shadow-error/40"]

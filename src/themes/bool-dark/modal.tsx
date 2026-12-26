@@ -233,11 +233,13 @@ export const Modal = ({
                                                     "cursor-pointer",
                                                     "rounded-sm",
                                                     "text-tertiary",
-                                                    "transition-colors",
+                                                    "transition",
+                                                    "duration-200",
+                                                    "ease-out",
                                                     "hover:text-white",
-                                                    "focus-visible:outline-2",
-                                                    "focus-visible:outline-offset-2",
-                                                    "focus-visible:outline-secondary"
+                                                    "outline-hidden",
+                                                    "focus-visible:shadow-[0_0_0_3px]",
+                                                    "focus-visible:shadow-secondary/50"
                                                 ])}
                                                 onClick={() =>
                                                     closeModalHandler({

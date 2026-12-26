@@ -48,7 +48,15 @@ export const IconBadge = ({
                 ...radiusClasses[size],
                 className
             ],
-            macroJoin(["p-2", "flex", "items-center", "justify-center"])
+            macroJoin([
+                "p-2",
+                "transition-colors",
+                "duration-200",
+                "ease-out",
+                "flex",
+                "items-center",
+                "justify-center"
+            ])
         )}
     />
 );

@@ -45,7 +45,10 @@ export const Badge = ({
                     "inline-block",
                     "rounded-full",
                     "ring-1",
-                    "ring-inset"
+                    "ring-inset",
+                    "transition-colors",
+                    "duration-200",
+                    "ease-out"
                 ])
             )}
             children={children}

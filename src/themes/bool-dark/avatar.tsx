@@ -28,7 +28,11 @@ export const Avatar = ({
                     "flex",
                     "justify-center",
                     "items-center",
-                    "cursor-pointer"
+                    "cursor-pointer",
+                    "hover:brightness-125",
+                    "transition",
+                    "duration-200",
+                    "ease-out"
                 ])
             )}>
             <User

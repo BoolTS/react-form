@@ -35,7 +35,13 @@ export const Label = ({
             children={children}
             className={classJoiner(
                 [...textSizeClasses[size], className],
-                macroJoin(["text-septenary", "font-medium"])
+                macroJoin([
+                    "text-septenary",
+                    "font-medium",
+                    "transition-colors",
+                    "duration-200",
+                    "ease-out"
+                ])
             )}
         />
         {required && (

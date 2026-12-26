@@ -56,17 +56,22 @@ export const TextArea = ({
         <div
             className={classJoiner(
                 !isValid
-                    ? ["border-error", "has-focus-visible:outline-error"]
+                    ? ["border-error", "focus-within:shadow-error/50"]
                     : [
+                          ...(rootProps.disabled
+                              ? []
+                              : ["hover:not-focus-within:border-temporary"]),
                           "border-undenary",
-                          "has-focus-visible:outline-secondary"
+                          "focus-within:border-secondary",
+                          "focus-within:shadow-secondary/50"
                       ],
                 macroJoin([
                     "relative",
-                    "transition-colors",
+                    "transition",
+                    "duration-200",
+                    "ease-out",
                     "border",
-                    "has-focus-visible:outline-2",
-                    "has-focus-visible:outline-offset-2",
+                    "focus-within:shadow-[0_0_0_3px]",
                     "cursor-pointer",
                     "w-full",
                     "rounded-lg",
@@ -151,7 +156,12 @@ export const TextArea = ({
                     <p
                         className={classJoiner(
                             textSizeClasses[controlSize],
-                            macroJoin(["text-error", "text-nowrap", "truncate"])
+                            macroJoin([
+                                "animate-fade-in",
+                                "text-error",
+                                "text-nowrap",
+                                "truncate"
+                            ])
                         )}
                         children={invalidMessage}
                     />

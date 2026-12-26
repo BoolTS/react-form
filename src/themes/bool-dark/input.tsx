@@ -95,21 +95,34 @@ export const Input = ({
                               "inline-block",
                               "bg-transparent",
                               "cursor-pointer",
-                              ...(!isValid ? ["ring-2", "ring-error"] : [])
+                              ...(!isValid
+                                  ? [
+                                        "ring-2",
+                                        "ring-error",
+                                        "focus-within:ring-4"
+                                    ]
+                                  : [])
                           ]),
                     ...(!isValid
-                        ? ["border-error", "has-focus-visible:outline-error"]
+                        ? ["border-error", "focus-within:shadow-error/50"]
                         : [
+                              ...(rootProps.disabled
+                                  ? []
+                                  : [
+                                        "hover:not-focus-within:border-temporary"
+                                    ]),
                               "border-undenary",
-                              "has-focus-visible:outline-secondary"
+                              "focus-within:border-secondary",
+                              "focus-within:shadow-secondary/50"
                           ]),
                     ...[wrapperClassName].flat()
                 ],
                 macroJoin([
                     "relative",
-                    "transition-colors",
-                    "has-focus-visible:outline-2",
-                    "has-focus-visible:outline-offset-2"
+                    "transition",
+                    "duration-200",
+                    "ease-out",
+                    "focus-within:shadow-[0_0_0_3px]"
                 ])
             )}>
             {errorDisplay !== "tooltip" ? (
@@ -223,6 +236,7 @@ export const Input = ({
                     title={invalidMessage}>
                     <p
                         className={classJoiner([
+                            "animate-fade-in",
                             "text-error",
                             "text-nowrap",
                             "truncate",

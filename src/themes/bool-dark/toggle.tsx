@@ -40,9 +40,12 @@ export const Toggle = ({
                     "cursor-pointer",
                     "select-none",
                     "rounded-full",
-                    "has-focus-visible:outline-2",
-                    "has-focus-visible:outline-offset-2",
-                    "has-focus-visible:outline-secondary"
+                    "hover:brightness-110",
+                    "transition",
+                    "duration-200",
+                    "ease-out",
+                    "has-focus-visible:shadow-[0_0_0_3px]",
+                    "has-focus-visible:shadow-secondary/50"
                 ])}>
                 <input
                     type="checkbox"

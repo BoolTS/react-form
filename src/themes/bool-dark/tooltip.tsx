@@ -115,6 +115,9 @@ export const Tooltip = ({
 
                                 "rounded-lg",
                                 "shadow-lg",
+                                "transition-colors",
+                                "duration-200",
+                                "ease-out",
                                 "min-w-48",
                                 "max-w-[calc(100vw-1rem)]",
                                 "w-fit"

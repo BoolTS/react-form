@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+        "declaration": false,
+        "emitDeclarationOnly": false,
+        "noEmit": true,
+        "rootDir": "..",
+        "types": ["bun"]
+    },
+    "extends": "../tsconfig.json",
+    "include": ["./**/*.ts", "./**/*.tsx"]
+}

@@ -1,0 +1,29 @@
+{
+    "compilerOptions": {
+        "allowImportingTsExtensions": true,
+        "declaration": true,
+        "emitDeclarationOnly": true,
+        "jsx": "react-jsx",
+        "lib": ["ESNext", "DOM", "DOM.Iterable"],
+        "module": "ESNext",
+        "moduleDetection": "force",
+        "moduleResolution": "Bundler",
+        "noFallthroughCasesInSwitch": true,
+        "noPropertyAccessFromIndexSignature": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "outDir": "./dist",
+        "paths": {
+            "@root/*": ["./src/*"]
+        },
+        "rootDir": "./src",
+        "skipLibCheck": true,
+        "strict": true,
+        "stripInternal": true,
+        "target": "ESNext",
+        "types": [],
+        "useDefineForClassFields": true,
+        "verbatimModuleSyntax": true
+    },
+    "include": ["./src/**/*.ts", "./src/**/*.tsx"]
+}

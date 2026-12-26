@@ -1,0 +1,17 @@
+[fmt]
+bracketSameLine = true
+bracketSpacing = true
+htmlWhitespaceSensitivity = "ignore"
+ignorePatterns = ["dist/"]
+printWidth = 80
+quoteProps = "as-needed"
+semi = true
+singleAttributePerLine = false
+singleQuote = false
+sortImports = false
+tabWidth = 4
+trailingComma = "none"
+
+[test]
+preload = ["./tests/setup.ts"]
+root = "./tests"

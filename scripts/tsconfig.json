@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "declaration": false,
+        "emitDeclarationOnly": false,
+        "noEmit": true,
+        "noPropertyAccessFromIndexSignature": false,
+        "rootDir": "..",
+        "types": ["bun"]
+    },
+    "extends": "../tsconfig.json",
+    "include": ["./**/*.ts", "../app.build.ts"]
+}

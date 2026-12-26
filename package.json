@@ -1,0 +1,140 @@
+{
+    "author": "Trần Đức Tâm (Neo)",
+    "bugs": {
+        "url": "https://github.com/BoolTS/react-form/issues"
+    },
+    "exports": {
+        ".": {
+            "import": {
+                "types": "./dist/index.d.ts",
+                "default": "./dist/index.mjs"
+            },
+            "require": {
+                "types": "./dist/index.d.ts",
+                "default": "./dist/index.cjs"
+            }
+        },
+        "./themes/bool-dark": {
+            "import": {
+                "types": "./dist/themes/bool-dark/index.d.ts",
+                "default": "./dist/themes/bool-dark/index.mjs"
+            },
+            "require": {
+                "types": "./dist/themes/bool-dark/index.d.ts",
+                "default": "./dist/themes/bool-dark/index.cjs"
+            }
+        },
+        "./themes/bool-dark/theme.css": "./dist/themes/bool-dark/theme.css",
+        "./themes/bool-dark/standalone": {
+            "import": {
+                "types": "./dist/themes/bool-dark/index.d.ts",
+                "default": "./dist/themes/bool-dark-standalone/index.mjs"
+            },
+            "require": {
+                "types": "./dist/themes/bool-dark/index.d.ts",
+                "default": "./dist/themes/bool-dark-standalone/index.cjs"
+            }
+        },
+        "./themes/bool-dark/styles.css": "./dist/themes/bool-dark-standalone/styles.css",
+        "./themes/rego": {
+            "import": {
+                "types": "./dist/themes/rego/index.d.ts",
+                "default": "./dist/themes/rego/index.mjs"
+            },
+            "require": {
+                "types": "./dist/themes/rego/index.d.ts",
+                "default": "./dist/themes/rego/index.cjs"
+            }
+        },
+        "./themes/rego/theme.css": "./dist/themes/rego/theme.css",
+        "./themes/rego/standalone": {
+            "import": {
+                "types": "./dist/themes/rego/index.d.ts",
+                "default": "./dist/themes/rego-standalone/index.mjs"
+            },
+            "require": {
+                "types": "./dist/themes/rego/index.d.ts",
+                "default": "./dist/themes/rego-standalone/index.cjs"
+            }
+        },
+        "./themes/rego/styles.css": "./dist/themes/rego-standalone/styles.css",
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "./dist",
+        "./src"
+    ],
+    "homepage": "https://github.com/BoolTS/react-form#readme",
+    "keywords": [
+        "bool",
+        "typescript",
+        "react",
+        "form",
+        "validation"
+    ],
+    "license": "MIT",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.mjs",
+    "name": "@bool-ts/react-form",
+    "private": false,
+    "publishConfig": {
+        "access": "public"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/BoolTS/react-form.git"
+    },
+    "scripts": {
+        "build": "tsc --noEmit && bun run ./app.build.ts",
+        "fmt": "bun fmt \"./**/*.{ts,tsx}\"",
+        "test": "bun test",
+        "typecheck": "tsc --noEmit && tsc --noEmit -p ./tests/tsconfig.json && tsc --noEmit -p ./scripts/tsconfig.json"
+    },
+    "type": "module",
+    "types": "./dist/index.d.ts",
+    "version": "0.0.1",
+    "dependencies": {
+        "@bool-ts/event-bus": "^2.0.0",
+        "uuid": "^14.0.3"
+    },
+    "devDependencies": {
+        "@awesome-reveal/react": "^1.0.0",
+        "@happy-dom/global-registrator": "^21.0.4",
+        "@testing-library/dom": "^10.4.2",
+        "@testing-library/react": "^16.3.3",
+        "@types/bun": "^1.5.0",
+        "@types/react": "^19.3.4",
+        "@types/react-dom": "^19.3.0",
+        "lightningcss": "^1.33.0",
+        "lucide-react": "^1.96.0",
+        "magic-string": "^1.5.3",
+        "oxc-parser": "^0.164.0",
+        "postcss": "^8.5.35",
+        "postcss-selector-parser": "^7.2.1",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "tailwindcss": "^4.3.5",
+        "typescript": "^7.1.2"
+    },
+    "peerDependencies": {
+        "@awesome-reveal/react": "^1.0.0",
+        "lucide-react": "^1.96.0",
+        "react": ">=19.2.0",
+        "react-dom": ">=19.2.0",
+        "tailwindcss": "^4.0.0"
+    },
+    "peerDependenciesMeta": {
+        "@awesome-reveal/react": {
+            "optional": true
+        },
+        "lucide-react": {
+            "optional": true
+        },
+        "react-dom": {
+            "optional": true
+        },
+        "tailwindcss": {
+            "optional": true
+        }
+    }
+}

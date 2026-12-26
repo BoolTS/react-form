@@ -1,0 +1,9 @@
+{
+    "extends": "./tsconfig.json",
+    "files": [
+        "./src/index.ts",
+        "./src/themes/bool-dark/index.ts",
+        "./src/themes/rego/index.ts"
+    ],
+    "include": []
+}
